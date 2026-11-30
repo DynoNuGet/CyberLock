@@ -4,6 +4,9 @@
 
 ---
 
+## Link para abrir o site no navegador
+[Clique aqui para abrir o site](https://dynonuget.github.io/CyberLock/#/)
+
 ## Descrição do Projeto
 
 Um site informativo gamificado com objetivo de conscientizar e instruir a população quanto ao tema de vazamento de dados e informações pessoais no ambiente virtual.
