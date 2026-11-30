@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 import { Login } from './screens/Login';
 import { AuthScreen } from './screens/Cadastro';
 import { Home } from './screens/Home';
